@@ -11,7 +11,7 @@ I need to train a 600 dim QT model for a true apples to apples comparison, but t
 
 Actually I'm fairly confident that my model gives better embeddings, especially when you look at the 
 
-|     | QT    | D2V  |
+|     | D2V    | QT  |
 |-----|-------|------|
 | RI | 0.4853e-05 | 0.1296 |
 | AMI| 3.5654e-05 | 0.1306 | 
