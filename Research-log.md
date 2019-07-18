@@ -9,6 +9,16 @@ So got the comparison up and running for the taboola dataset - tentatively looki
 
 I need to train a 600 dim QT model for a true apples to apples comparison, but this is good.
 
+Actually I'm fairly confident that my model gives better embeddings, especially when you look at the 
+
+Rand Index:
+0.4853e-05
+0.1296
+
+Adjusted MI score:
+3.5654e-05
+0.1306
+
 ## 07/16/19
 
 Okay so I think what I want to do is to evaluate my embedding technique, the trained doc2vec, and the taboola d2v as embedding modules. 
