@@ -15,6 +15,8 @@ Actually I'm fairly confident that my model gives better embeddings, especially 
 |-----|-------|------|
 | RI | 0.4853e-05 | 0.1296 |
 | AMI| 3.5654e-05 | 0.1306 | 
+| train acc| 17.30%  | 16.96% | 
+| test acc | 55.60% | 55.10%| 
 
 ## 07/16/19
 
