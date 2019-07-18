@@ -1,4 +1,10 @@
 # second research log for kicks
+## 07/18/19
+
+I want to use the top level taxonomy to do the same thing with the taboola dataset today. 
+
+Also look at the mean classifier, but just on the taxonomy - my hunch is that it will actually perform very well. Or actually if it performs well that means that the word is close to the document... Need to think about this more actually.
+
 
 ## 07/16/19
 
