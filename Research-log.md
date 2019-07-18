@@ -11,13 +11,10 @@ I need to train a 600 dim QT model for a true apples to apples comparison, but t
 
 Actually I'm fairly confident that my model gives better embeddings, especially when you look at the 
 
-Rand Index:
-0.4853e-05
-0.1296
-
-Adjusted MI score:
-3.5654e-05
-0.1306
+|     | QT    | D2V  |
+|-----|-------|------|
+| RI | 0.4853e-05 | 0.1296 |
+| AMI| 3.5654e-05 | 0.1306 | 
 
 ## 07/16/19
 
