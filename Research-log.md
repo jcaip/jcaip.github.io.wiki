@@ -5,6 +5,9 @@ I want to use the top level taxonomy to do the same thing with the taboola datas
 
 Also look at the mean classifier, but just on the taxonomy - my hunch is that it will actually perform very well. Or actually if it performs well that means that the word is close to the document... Need to think about this more actually.
 
+So got the comparison up and running for the taboola dataset - tentatively looking at 56% accuracy for QT and 17% for their doc2vec model 👍 
+
+I need to train a 600 dim QT model for a true apples to apples comparison, but this is good.
 
 ## 07/16/19
 
