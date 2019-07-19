@@ -36,3 +36,11 @@ Actually I'm fairly confident that my model gives better embeddings, especially 
 | test acc |16.96% | 55.10%| 
 
 Actually just thought of a good idea - the 23 top level categories in the taxonomy should define a subspace - we should do classification upon this subspace.
+
+Talked to Di and he seems to be getting a very high result for 20newsgroup logistic regression on top of taboola's d2v - need to sync up about this. 
+
+## 07/19/19
+
+So this is what I'm thinking - I can take the 23 top-level taxonomies and encode them. 
+
+This should give me a 23 dimensional basis upon which I can project the document vectors and do classification. But since the vectors are probably orthogonal (Not sure about this) that means i can take the argmax of the dot product with each taxonomy.
