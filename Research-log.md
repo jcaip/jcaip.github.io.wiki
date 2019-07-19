@@ -42,3 +42,5 @@ Talked to Di and he seems to be getting a very high result for 20newsgroup logis
 So this is what I'm thinking - I can take the 23 top-level taxonomies and encode them. 
 
 This should give me a 23 dimensional basis upon which I can project the document vectors and do classification. But since the vectors are probably orthogonal (Not sure about this) that means i can take the argmax of the dot product with each taxonomy.
+
+^^ I tried this and got 24% accuracy. I don't know how to tie this in with the logistic classifier though. 
