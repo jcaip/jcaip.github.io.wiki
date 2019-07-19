@@ -28,12 +28,10 @@ I need to train a 600 dim QT model for a true apples to apples comparison, but t
 
 Actually I'm fairly confident that my model gives better embeddings, especially when you look at the clustering metrics
 
-|     | D2V    | QT  |
-|-----|-------|------|
-| Rand Index | 0.4853e-05 | 0.1296 |
-| Adjusted MI| 3.5654e-05 | 0.1306 | 
-| train acc| 17.30%  | 55.60% | 
-| test acc |16.96% | 55.10%| 
+|             |Rand Index| Adjusted MI  | train acc | test acc |
+|-------------|-------|------| ----| ---| 
+| Taboola D2V | 0.4853e-05 | 3.5654e-05| 17.30% |16.96% |
+| QT   (1000)  | 0.1296 | 0.1306 | 55.60% |  55.10%| 
 
 Actually just thought of a good idea - the 23 top level categories in the taxonomy should define a subspace - we should do classification upon this subspace.
 
