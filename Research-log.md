@@ -44,3 +44,7 @@ So this is what I'm thinking - I can take the 23 top-level taxonomies and encode
 This should give me a 23 dimensional basis upon which I can project the document vectors and do classification. But since the vectors are probably orthogonal (Not sure about this) that means i can take the argmax of the dot product with each taxonomy.
 
 ^^ I tried this and got 24% accuracy. I don't know how to tie this in with the logistic classifier though. 
+
+This may be off because I need to normalize the vectors - going to take a look at this. 
+
+Found bug of the logistic performance as well: It's because of not preprocessing the vector
