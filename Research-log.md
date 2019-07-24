@@ -57,3 +57,11 @@ Now these are things I want to try:
 - Somehow use taxonomy text data for dataless classification.
 - also TSNE of QT model embeddings segmented by top level taxonomy.
 
+## 07/21/19
+
+Hey Ive been thinking a bit and I think we can get a better evaluation metric from the Theoretical Analysis of [CURL paper](http://www.offconvex.org/2019/03/19/CURL/), which is to take the average supervised classification loss across any two target categories. This way we can take advantage of the full taxonomy (by taking each terminal node of the taxonomy as it’s own data generating distribution described in the framework ) rather than just be limited to the top level taxonomy.
+
+If you read the “Testing Representations” part of the blog post, it goes into a bit more detail.
+I think that this also gives a natural extension for improvement - since the CURL frameworks treats each data-generation distribution as distinct, but ours in theory should be hererichical, so we should see if we can tweak what they do to reflect that.
+
+The other thing I like about this metric is that it addresses one of the reservations I have about just trying to predict top-level taxonomy which is that we would probably get the best performance if we just fit a RNN with a softmax on top, and then take the RNN hidden layer as the embeddings. But under this metric this embedding probably does not perform well, as it’ll be unable to separate sentences within classes.
