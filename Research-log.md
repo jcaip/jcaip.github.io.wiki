@@ -50,11 +50,6 @@ Found bug of the logistic performance as well: It's because of not preprocessing
 
 Now getting the following results: 
 
-
-Fit logistic model on qt with train acc: 55.50% test acc: 54.72%
-0.11479992566020727
-0.1783990162739141
-
 |             |Rand Index| Adjusted MI  | train acc | test acc |
 |-------------|-------|------| ----| ---| 
 | Taboola D2V (600) | 8.77% | 16.41%| 49.43% |49.01% |
