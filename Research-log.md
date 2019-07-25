@@ -51,10 +51,14 @@ Found bug of the logistic performance as well: It's because of not preprocessing
 Now getting the following results: 
 
 
+Fit logistic model on qt with train acc: 55.50% test acc: 54.72%
+0.11479992566020727
+0.1783990162739141
+
 |             |Rand Index| Adjusted MI  | train acc | test acc |
 |-------------|-------|------| ----| ---| 
-| Taboola D2V | 0.4853e-05 | 3.5654e-05| 17.30% |16.96% |
-| QT   (1000)  | 0.1296 | 0.1306 | 55.60% |  55.10%| 
+| Taboola D2V (600) | 8.77% | 16.41%| 49.43% |49.01% |
+| QT   (1000)  | 11.48% | 17.84% | 5550% |  54.72%| 
 
 Althought to be fair the QT embedding does have 400 more dimensions so it's not a complete apples to apples comparison.
 
