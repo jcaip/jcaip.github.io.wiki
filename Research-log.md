@@ -29,6 +29,7 @@ I need to train a 600 dim QT model for a true apples to apples comparison, but t
 Actually I'm fairly confident that my model gives better embeddings, especially when you look at the clustering metrics
 
 **BAD RESULTS**
+
 |             |Rand Index| Adjusted MI  | train acc | test acc |
 |-------------|-------|------| ----| ---| 
 | Taboola D2V | 0.4853e-05 | 3.5654e-05| 17.30% |16.96% |
