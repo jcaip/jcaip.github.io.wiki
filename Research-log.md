@@ -30,14 +30,11 @@ Actually I'm fairly confident that my model gives better embeddings, especially 
 
 **BAD RESULTS**
 
-|             |Rand Index| Adjusted MI  | train acc | test acc |
-|-------------|-------|------| ----| ---| 
-| Taboola D2V | 0.4853e-05 | 3.5654e-05| 17.30% |16.96% |
-| QT   (1000)  | 0.1296 | 0.1306 | 55.60% |  55.10%| 
 
 Actually just thought of a good idea - the 23 top level categories in the taxonomy should define a subspace - we should do classification upon this subspace.
 
 Talked to Di and he seems to be getting a very high result for 20newsgroup logistic regression on top of taboola's d2v - need to sync up about this. 
+
 
 ## 07/19/19
 
@@ -51,6 +48,16 @@ This may be off because I need to normalize the vectors - going to take a look a
 
 Found bug of the logistic performance as well: It's because of not preprocessing the vector
 
+Now getting the following results: 
+
+
+|             |Rand Index| Adjusted MI  | train acc | test acc |
+|-------------|-------|------| ----| ---| 
+| Taboola D2V | 0.4853e-05 | 3.5654e-05| 17.30% |16.96% |
+| QT   (1000)  | 0.1296 | 0.1306 | 55.60% |  55.10%| 
+
+Althought to be fair the QT embedding does have 400 more dimensions so it's not a complete apples to apples comparison.
+
 Now these are things I want to try:
 - Try the 600 dim QT model.
 - Try training QT model on a subset of the data (just part 00001) and see the results.
@@ -60,9 +67,8 @@ Now these are things I want to try:
 
 ## 07/21/19
 
-Hey Ive been thinking a bit and I think we can get a better evaluation metric from the Theoretical Analysis of [CURL paper](http://www.offconvex.org/2019/03/19/CURL/), which is to take the average supervised classification loss across any two target categories. This way we can take advantage of the full taxonomy (by taking each terminal node of the taxonomy as it’s own data generating distribution described in the framework ) rather than just be limited to the top level taxonomy.
+I've been thinking a bit and I think we can get a better evaluation metric from the Theoretical Analysis of [CURL paper](http://www.offconvex.org/2019/03/19/CURL/), which is to take the average supervised classification loss across any two target categories. This way we can take advantage of the full taxonomy (by taking each terminal node of the taxonomy as it’s own data generating distribution described in the framework ) rather than just be limited to the top level taxonomy.
 
-If you read the “Testing Representations” part of the blog post, it goes into a bit more detail.
 I think that this also gives a natural extension for improvement - since the CURL frameworks treats each data-generation distribution as distinct, but ours in theory should be hererichical, so we should see if we can tweak what they do to reflect that.
 
 The other thing I like about this metric is that it addresses one of the reservations I have about just trying to predict top-level taxonomy which is that we would probably get the best performance if we just fit a RNN with a softmax on top, and then take the RNN hidden layer as the embeddings. But under this metric this embedding probably does not perform well, as it’ll be unable to separate sentences within classes.
