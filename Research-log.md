@@ -71,3 +71,6 @@ I've been thinking a bit and I think we can get a better evaluation metric from 
 I think that this also gives a natural extension for improvement - since the CURL frameworks treats each data-generation distribution as distinct, but ours in theory should be hererichical, so we should see if we can tweak what they do to reflect that.
 
 The other thing I like about this metric is that it addresses one of the reservations I have about just trying to predict top-level taxonomy which is that we would probably get the best performance if we just fit a RNN with a softmax on top, and then take the RNN hidden layer as the embeddings. But under this metric this embedding probably does not perform well, as it’ll be unable to separate sentences within classes.
+
+## 07/27/19
+So it looks like the BERT training objective for predict next sentence is very similar to QT - it should just be better since it's a larger model with more parameters. 
