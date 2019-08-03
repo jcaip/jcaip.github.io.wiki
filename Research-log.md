@@ -68,9 +68,17 @@ Now these are things I want to try:
 
 I've been thinking a bit and I think we can get a better evaluation metric from the Theoretical Analysis of [CURL paper](http://www.offconvex.org/2019/03/19/CURL/), which is to take the average supervised classification loss across any two target categories. This way we can take advantage of the full taxonomy (by taking each terminal node of the taxonomy as it’s own data generating distribution described in the framework ) rather than just be limited to the top level taxonomy.
 
-I think that this also gives a natural extension for improvement - since the CURL frameworks treats each data-generation distribution as distinct, but ours in theory should be hererichical, so we should see if we can tweak what they do to reflect that.
+I think that this also gives a natural extension for improvement - since the CURL frameworks treats each data-generation distribution as distinct, but ours in theory should be hierarchical, so we should see if we can tweak what they do to reflect that.
 
 The other thing I like about this metric is that it addresses one of the reservations I have about just trying to predict top-level taxonomy which is that we would probably get the best performance if we just fit a RNN with a softmax on top, and then take the RNN hidden layer as the embeddings. But under this metric this embedding probably does not perform well, as it’ll be unable to separate sentences within classes.
 
 ## 07/27/19
 So it looks like the BERT training objective for predict next sentence is very similar to QT - it should just be better since it's a larger model with more parameters. 
+
+## 08/02/19
+I'm way behind on this and haven't been doing much work, but I think I can finally bunker down and really focus on this. 
+
+I think maybe it makes sense to look at ELMO embeddings, BERT word embeddings, and then different fine-tuning strategies. 
+Maybe look to this as a comparison of embeddings instead of a comparison against topic model stuff. 
+
+But anyways, need to get back at it. 
