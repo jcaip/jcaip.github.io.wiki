@@ -99,3 +99,4 @@ This is coming together a little bit, but it looks like it has a minimal effect 
 
 Woot - looks like fine-tuning is good. Now trying to fine-tune on 20 news group data. Training on 20 news seems to have no effect. 
 
+Now going to work on BERT metrics and see how that goes. Stuck on some masking stuff, but this looks doable.
