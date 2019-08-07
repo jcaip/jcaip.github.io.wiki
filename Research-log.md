@@ -95,8 +95,16 @@ This is coming together a little bit, but it looks like it has a minimal effect 
 | QT   (1000)                     | 10.37%   | 17.73%       | 56.15%    |  54.11% |
 | FT-QT  (Taboola, 10000 lines)   | 15.32%   | 24.00%       | 57.73%    |  54.56% | 
 | FT-QT  (Taboola, 427419 lines)  | 22.15%   | 30.12%       | 62.42%    |  59.74% | 
-| FT-QT  (20news, 18846 lines)    | 10.56%   | 17.28%       | 53.49%    |  50.73% | 
+| FT-QT  (20news, 18846 lines)    | 10.56%   | 17.28%       | 53.49%    |  50.73% |
+| BERT   (768) CLS layer          | 8.88%    | 15.70%       | 53.20%    |  51.55% |
+| BERT   (768) mean pooling       | 8.31%    | 15.77%       | 54.87%    |  54.17% | 
+
 
 Woot - looks like fine-tuning is good. Now trying to fine-tune on 20 news group data. Training on 20 news seems to have no effect. 
 
 Now going to work on BERT metrics and see how that goes. Stuck on some masking stuff, but this looks doable.
+
+## 08/07/19
+Updated table with initial BERT run, but now going to try mean pooling of BERT word tokens.
+
+I think I also want to try a BERT-QT model, if possible, and also an ELMO-QT model to try and see how much the word vectors matter. 
