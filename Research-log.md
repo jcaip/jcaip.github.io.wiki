@@ -89,7 +89,7 @@ Today working on getting fine-tuning working, by training a classifier on top.
 
 This is coming together a little bit, but it looks like it has a minimal effect - but this may have been because I wasn't passing in the qt parameters to the optimizer - and then I forgot to call `optimizer.zero_grad()`.
 
-|                                 |Rand Index| Adjusted MI  | train acc | test acc |
+|        TOP LEVEL TAXONOMY       |Rand Index| Adjusted MI  | train acc | test acc |
 |---------------------------------|----------|--------------| ----------| ---------| 
 | Taboola D2V (600)               | 9.85%    | 17.22%       | 49.81%    |  48.13% |
 | QT   (1000)                     | 10.37%   | 17.73%       | 56.15%    |  54.11% |
@@ -111,10 +111,24 @@ I think I also want to try a BERT-QT model, if possible, and also an ELMO-QT mod
 
 Also trying section label now:
 
-|              SECTION            |Rand Index| Adjusted MI  | train acc | test acc |
+| SECTION(60 categories)          |Rand Index| Adjusted MI  | train acc | test acc |
 |---------------------------------|----------|--------------| ----------| ---------| 
 | Taboola D2V (600)               | 3.18%    | 5.35%        | 57.61%    |  28.72% |
 | QT   (1000)                     | 2.87%    | 8.69%        | 84.78%    |  37.22% |
 | FT-QT  (SAME, 35433 lines)      | 8.73%    | 23.37%       | 96.89%    |  54.99% | 
 | BERT (cls, 768 )                | 1.18%    | 5.30%        | 21.81%    |  16.63% | 
 | BERT  (pool, 768)               | 1.73%    | 5.47%        | 34.16%    |  17.41% | 
+
+
+| SECTION(14 categories) 30k lines  |Rand Index| Adjusted MI  | train acc | test acc | cluster_acc |
+|---------------------------------|----------|--------------| ----------| ---------| ----|
+| Taboola D2V (600)               | 6.99%    | 8.12%        | 53.37%    |  44.41% |  |
+| QT   (1000)                     | 5.95%    | 9.24%        | 67.84%    |  52.80% |  |
+| FT-QT  (SAME, 10000 lines)      | 12.52%   | 19.84%       | 72.00%    |  57.82% | |
+| BERT (cls, 768 )                | 2.25%    | 6.01%        | 33.20%    |  30.88% | |
+| BERT  (pool, 768)               | 1.82%    | 5.04%        | 29.30%    |  26.08% | |
+| taboola BERT                    | NA      | NA        | NA    |  NA | .306 |
+| taboola BERT  fine-tuned        | NA      | NA        | NA    |  NA | .851 |
+
+
+
