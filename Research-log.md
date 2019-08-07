@@ -89,11 +89,12 @@ Today working on getting fine-tuning working, by training a classifier on top.
 
 This is coming together a little bit, but it looks like it has a minimal effect - but this may have been because I wasn't passing in the qt parameters to the optimizer - and then I forgot to call `optimizer.zero_grad()`.
 
-|             |Rand Index| Adjusted MI  | train acc | test acc |
-|-------------|-------|------| ----| ---| 
-| Taboola D2V (600) | 0.11 | 0.16 | 49.81% |48.13% |
-| QT   (1000)  | 0.12 | 0.18 | 56.15% |  54.11%| 
-| FT-QT   (1000)  | 0.22 | 0.30 | 62.42% |  59.74%| 
+|                                 |Rand Index| Adjusted MI  | train acc | test acc |
+|---------------------------------|----------|--------------| ----------| ---------| 
+| Taboola D2V (600)               | 9.85%    | 17.22%       | 49.81%    |  48.13% |
+| QT   (1000)                     | 10.37%   | 17.73%       | 56.15%    |  54.11% | 
+| FT-QT  (Taboola, 427419 lines)  | 22.15%   | 30.12%       | 62.42%    |  59.74% | 
+| FT-QT  (20news, 18846 lines)    | 10.56%   | 17.28%       | 53.49%    |  50.73% | 
 
-Woot - looks like fine-tuning is good
+Woot - looks like fine-tuning is good. Now trying to fine-tune on 20 news group data. Training on 20 news seems to have no effect. 
 
