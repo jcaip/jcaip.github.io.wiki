@@ -108,3 +108,11 @@ Now going to work on BERT metrics and see how that goes. Stuck on some masking s
 Updated table with initial BERT run, but now going to try mean pooling of BERT word tokens.
 
 I think I also want to try a BERT-QT model, if possible, and also an ELMO-QT model to try and see how much the word vectors matter. 
+
+Also trying section label now:
+
+|              SECTION            |Rand Index| Adjusted MI  | train acc | test acc |
+|---------------------------------|----------|--------------| ----------| ---------| 
+| Taboola D2V (600)               | 3.18%    | 5.35%        | 57.61%    |  28.72% |
+| QT   (1000)                     | 2.87%    | 8.69%        | 84.78%    |  37.22% |
+| FT-QT  (SAME, 35433 lines)      | 8.73%    | 23.37%       | 96.89%    |  54.99% | 
