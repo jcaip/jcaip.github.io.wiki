@@ -130,5 +130,5 @@ Also trying section label now:
 | taboola BERT                    | NA      | NA        | NA    |  NA | .306 |
 | taboola BERT  fine-tuned        | NA      | NA        | NA    |  NA | .851 |
 
-
+Taking a crack at BERT fine-tuning now ... I should really make this into a script so I can standardize these results.
 
