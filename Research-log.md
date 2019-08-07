@@ -53,7 +53,7 @@ Now getting the following results:
 |             |Rand Index| Adjusted MI  | train acc | test acc |
 |-------------|-------|------| ----| ---| 
 | Taboola D2V (600) | 8.77% | 16.41%| 49.43% |49.01% |
-| QT   (1000)  | 11.48% | 17.84% | 5550% |  54.72%| 
+| QT   (1000)  | 11.48% | 17.84% | 55.50% |  54.72%| 
 
 Althought to be fair the QT embedding does have 400 more dimensions so it's not a complete apples to apples comparison.
 
@@ -82,3 +82,18 @@ I think maybe it makes sense to look at ELMO embeddings, BERT word embeddings, a
 Maybe look to this as a comparison of embeddings instead of a comparison against topic model stuff. 
 
 But anyways, need to get back at it. 
+
+## 08/06/19
+
+Today working on getting fine-tuning working, by training a classifier on top.
+
+This is coming together a little bit, but it looks like it has a minimal effect - but this may have been because I wasn't passing in the qt parameters to the optimizer - and then I forgot to call `optimizer.zero_grad()`.
+
+|             |Rand Index| Adjusted MI  | train acc | test acc |
+|-------------|-------|------| ----| ---| 
+| Taboola D2V (600) | 0.11 | 0.16 | 49.81% |48.13% |
+| QT   (1000)  | 0.12 | 0.18 | 56.15% |  54.11%| 
+| FT-QT   (1000)  | 0.22 | 0.30 | 62.42% |  59.74%| 
+
+Woot - looks like fine-tuning is good
+
