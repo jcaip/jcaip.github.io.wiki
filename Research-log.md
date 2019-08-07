@@ -92,7 +92,8 @@ This is coming together a little bit, but it looks like it has a minimal effect 
 |                                 |Rand Index| Adjusted MI  | train acc | test acc |
 |---------------------------------|----------|--------------| ----------| ---------| 
 | Taboola D2V (600)               | 9.85%    | 17.22%       | 49.81%    |  48.13% |
-| QT   (1000)                     | 10.37%   | 17.73%       | 56.15%    |  54.11% | 
+| QT   (1000)                     | 10.37%   | 17.73%       | 56.15%    |  54.11% |
+| FT-QT  (Taboola, 10000 lines)   | 15.32%   | 24.00%       | 57.73%    |  54.56% | 
 | FT-QT  (Taboola, 427419 lines)  | 22.15%   | 30.12%       | 62.42%    |  59.74% | 
 | FT-QT  (20news, 18846 lines)    | 10.56%   | 17.28%       | 53.49%    |  50.73% | 
 
