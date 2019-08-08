@@ -98,6 +98,7 @@ This is coming together a little bit, but it looks like it has a minimal effect 
 | FT-QT  (20news, 18846 lines)    | 10.56%   | 17.28%       | 53.49%    |  50.73% |
 | BERT   (768) CLS layer          | 8.88%    | 15.70%       | 53.20%    |  51.55% |
 | BERT   (768) mean pooling       | 8.31%    | 15.77%       | 54.87%    |  54.17% | 
+| BERT   (768) CLS fine-tuned     | 26.83%   | 32.99%      | 62.21%    |  53.88% | 
 
 
 Woot - looks like fine-tuning is good. Now trying to fine-tune on 20 news group data. Training on 20 news seems to have no effect. 
@@ -132,3 +133,8 @@ Also trying section label now:
 
 Taking a crack at BERT fine-tuning now ... I should really make this into a script so I can standardize these results.
 
+## 08/08/19 
+
+Okay, it's now a script ... For some reason I can't do big batch sizes with BERT, so I should try and figure that out. 
+
+In the meantime I'm going to give BERT-QT a shot. 
