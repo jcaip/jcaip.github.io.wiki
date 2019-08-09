@@ -121,13 +121,14 @@ Also trying section label now:
 | BERT  (pool, 768)               | 1.73%    | 5.47%        | 34.16%    |  17.41% | 
 
 
-| SECTION(14 categories) 30k lines  |Rand Index| Adjusted MI  | train acc | test acc | cluster_acc |
-|---------------------------------|----------|--------------| ----------| ---------| ----|
-| Taboola D2V (600)               | 6.99%    | 8.12%        | 53.37%    |  44.41% |  |
-| QT   (1000)                     | 5.95%    | 9.24%        | 67.84%    |  52.80% |  |
-| FT-QT  (SAME, 10000 lines)      | 12.52%   | 19.84%       | 72.00%    |  57.82% | |
-| BERT (cls, 768 )                | 2.25%    | 6.01%        | 33.20%    |  30.88% | |
-| BERT  (pool, 768)               | 1.82%    | 5.04%        | 29.30%    |  26.08% | |
+| SECTION(14 categories) 30k lines  |Rand Index| Adjusted MI  | train acc | test acc | 
+|---------------------------------|----------|--------------| ----------| ---------|
+| Taboola D2V (600)               | 6.99%    | 8.12%        | 53.37%    |  44.41% |  
+| QT   (1000)                     | 5.95%    | 9.24%        | 67.84%    |  52.80% |  
+| FT-QT  (SAME, 10000 lines)      | 12.52%   | 19.84%       | 72.00%    |  57.82% | 
+| BERT (cls, 768 )                | 2.25%    | 6.01%        | 33.20%    |  30.88% | 
+| BERT  (pool, 768)               | 1.82%    | 5.04%        | 29.30%    |  26.08% | 
+| BERT (cls, 768 )  fine          | 38.56%   | 42.55%       | 76.93%    |  68.92% | 
 | taboola BERT                    | NA      | NA        | NA    |  NA | .306 |
 | taboola BERT  fine-tuned        | NA      | NA        | NA    |  NA | .851 |
 
@@ -137,4 +138,9 @@ Taking a crack at BERT fine-tuning now ... I should really make this into a scri
 
 Okay, it's now a script ... For some reason I can't do big batch sizes with BERT, so I should try and figure that out. 
 
-In the meantime I'm going to give BERT-QT a shot. 
+In the meantime I'm going to give BERT-QT a shot. (jk)
+
+## 08/09/19
+
+Working on reproducing the Taboola BERT results on section dataset. I need to figure out a way to find the optimal 1-1 mapping for accuracy. 
+
