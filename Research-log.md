@@ -144,3 +144,13 @@ In the meantime I'm going to give BERT-QT a shot. (jk)
 
 Working on reproducing the Taboola BERT results on section dataset. I need to figure out a way to find the optimal 1-1 mapping for accuracy. 
 
+## 08/10/19
+
+I'm working now on a test comparing against fine tuning by fitting a classifier on top. I want to see what it's like with different fine tuning strategies. 
+
+| fine-tuning experiments | ARI | AMI | train_acc | test_acc|
+|-------------------------|-----|-----|-----------|---------|
+|QT           | 8.37| 17.63 |78.91 | 43.79 |
+|QT  +classifier         | 20.61 | 42.35 | 80.57 | 50.75 |
+|QT  +only same category        | 20.61 | 42.35 | 80.57 | 50.75 |
+
