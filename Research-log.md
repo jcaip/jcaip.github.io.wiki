@@ -154,3 +154,4 @@ I'm working now on a test comparing against fine tuning by fitting a classifier 
 |BERT + FT       | 18.98 | 35.51 | 79.03 | 71.11 |
 |BERT  +only same category        | 0.10 | 0.38 | 74.12 | 53.29 |
 
+This is kind of strange - why is there better training accuracy but not better test accuracy?
