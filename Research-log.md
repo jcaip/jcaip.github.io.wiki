@@ -155,3 +155,16 @@ I'm working now on a test comparing against fine tuning by fitting a classifier 
 |BERT  +only same category        | 0.10 | 0.38 | 74.12 | 53.29 |
 
 This is kind of strange - why is there better training accuracy but not better test accuracy?
+
+
+## 08/12/19
+
+Rerunning the fine-tuning experiments:
+
+| fine-tuning experiments (20 news)  | train_acc | test_acc|
+|------------------------------------|-----------|---------|
+|BERT                                | 58.56     | 45.36   |
+|BERT + FT                           | 82.61     | 68.48   |
+|BERT  +only same category           | 74.12     | 53.29   |
+
+Okay going to try and do an abalation study on n_samples and the training_acc. 
