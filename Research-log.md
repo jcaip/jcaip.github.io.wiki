@@ -168,3 +168,6 @@ Rerunning the fine-tuning experiments:
 |BERT  +only same category           | 74.12     | 53.29   |
 
 Okay going to try and do an abalation study on n_samples and the training_acc. 
+
+## 08/13/19
+Trying fine tuning with two classifier losses + the qt dot product KL loss term - getting worse results on the joint training, which is no big surprise - but maybe this will do well for clustering?
