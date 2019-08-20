@@ -126,9 +126,9 @@ Also trying section label now:
 | Taboola D2V (600)               | 6.99%    | 8.12%        | 53.37%    |  44.41% |  
 | QT   (1000)                     | 5.95%    | 9.24%        | 67.84%    |  52.80% |  
 | FT-QT  (SAME, 10000 lines)      | 12.52%   | 19.84%       | 72.00%    |  57.82% | 
+| BERT (cls, 768 )  fine          | 38.56%   | 42.55%       | 76.93%    |  68.92% | 
 | BERT (cls, 768 )                | 2.25%    | 6.01%        | 33.20%    |  30.88% | 
 | BERT  (pool, 768)               | 1.82%    | 5.04%        | 29.30%    |  26.08% | 
-| BERT (cls, 768 )  fine          | 38.56%   | 42.55%       | 76.93%    |  68.92% | 
 | taboola BERT                    | NA      | NA        | NA    |  NA | .306 |
 | taboola BERT  fine-tuned        | NA      | NA        | NA    |  NA | .851 |
 
